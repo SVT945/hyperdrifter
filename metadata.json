@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Hyperdrifter: 4D Narrative",
+  "description": "A narrative-driven exploration game set in 4D space. Players navigate a tesseract structure while an AI storyteller guides them through the mysteries of the hyper-dimension using the Gemini API.",
+  "requestFramePermissions": []
+}
